@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "LEHPM 1-3365",
+            "ra_deg": 52.6651396,
+            "dec_deg": -23.8126937,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Bard14",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "CWISE J033039.63-234845.6"
+        },
+        {
+            "other_name": "LEHPM 1-3365"
+        }
+    ]
+}

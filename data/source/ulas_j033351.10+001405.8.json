@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J033351.10+001405.8",
+            "ra_deg": 53.4614426,
+            "dec_deg": 0.235058,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Bard14",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "ULAS J033351.10+001405.8"
+        }
+    ]
+}

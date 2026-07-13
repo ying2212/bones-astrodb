@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J124425.75+102439.3",
+            "ra_deg": 191.1082044,
+            "dec_deg": 10.4119942,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "ULAS J124425.75+102439.3"
+        }
+    ]
+}

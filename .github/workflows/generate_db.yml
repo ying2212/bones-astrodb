@@ -41,8 +41,8 @@ jobs:
         echo "Release tag: $release_tag"
 
         # Create copy of database file with release tag
-        cp astrodb-template.sqlite astrodb-template-${release_tag}.sqlite
-        echo "Release copy created: astrodb-template-${release_tag}.sqlite"
+        cp bonesdb.sqlite bonesdb-${release_tag}.sqlite
+        echo "Release copy created: bonesdb-${release_tag}.sqlite"
       shell: bash
       if: ${{ github.event_name == 'release' }}
 

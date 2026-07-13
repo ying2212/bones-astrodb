@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LSR J0822+1700",
+            "ra_deg": 125.6406303,
+            "dec_deg": 17.0052578,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LSR J0822+1700"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J20402401+6959057",
+            "ra_deg": 310.1004436,
+            "dec_deg": 69.9850469,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Luhm14.126",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J20402401+6959057"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J150457.65+053800.8",
+            "ra_deg": 226.240234,
+            "dec_deg": 5.633563,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg25.79",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "ULAS J150457.65+053800.8"
+        }
+    ]
+}

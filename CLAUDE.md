@@ -92,7 +92,7 @@ Regenerate the ER diagram (`docs/figures/schema_erd.png`) — requires graphviz:
 uv run python scripts/make_schema_erd.py
 ```
 
-`astrodb-template.sqlite` is also built and committed automatically by the "Generate Database SQLite file"
+`bonesdb.sqlite` is also built and committed automatically by the "Generate Database SQLite file"
 GitHub Actions workflow. It runs on manual `workflow_dispatch` or when a release is published — on a release it
 additionally creates a release-tagged copy of the sqlite file and moves the release tag to the new commit. It
 does not run on every push/PR, so the committed sqlite file can lag behind `schema.yaml`/`data/` between manual
@@ -113,7 +113,7 @@ tables are "lookup tables" (reference tables that must be loaded before tables t
 
 **The build pipeline** (`astrodb_utils.build_db_from_json`, called from `tests/conftest.py` and CI) reads
 `schema.yaml` + `database.toml`, creates a fresh SQLite database, and loads every JSON file in `data/` into it,
-honoring the lookup-table load order. This produces `astrodb-template.sqlite`. The `db` fixture in
+honoring the lookup-table load order. This produces `bonesdb.sqlite`. The `db` fixture in
 `tests/conftest.py` is session-scoped and autouse — every test gets a freshly rebuilt database, so tests don't
 need to manage database state themselves.
 

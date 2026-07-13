@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "APMPM J0559-2903",
+            "ra_deg": 89.7455128,
+            "dec_deg": -29.0574191,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "APMPM J0559-2903"
+        }
+    ]
+}

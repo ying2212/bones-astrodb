@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SSSPM J1256-1408",
+            "ra_deg": 194.0583877,
+            "dec_deg": -14.1445604,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SSSPM J1256-1408"
+        }
+    ]
+}

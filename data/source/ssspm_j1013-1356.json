@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SSSPM J1013-1356",
+            "ra_deg": 153.2806102,
+            "dec_deg": -13.93923931,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg04.73",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SSSPM J1013-1356"
+        }
+    ]
+}

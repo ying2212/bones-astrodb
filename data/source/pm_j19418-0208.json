@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "PM J19418-0208",
+            "ra_deg": 295.4705268,
+            "dec_deg": -2.1460941,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "PM J19418-0208"
+        }
+    ]
+}
