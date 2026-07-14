@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J06164006-6407194",
+            "ra_deg": 94.16692,
+            "dec_deg": -64.12208,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Cush09",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J06164006-6407194"
+        }
+    ]
+}

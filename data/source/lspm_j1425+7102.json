@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LSPM J1425+7102",
+            "ra_deg": 216.2709223,
+            "dec_deg": 71.0360241,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LSPM J1425+7102"
+        }
+    ]
+}

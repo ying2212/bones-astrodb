@@ -15,7 +15,7 @@ with open(SCHEMA_PATH, "r") as schema_file:
     for table in schema["tables"]:
         table_name = table["name"]
         table_path = os.path.join(DOCS_DIR, SCHEMA_SUB_DIR, f"{table_name}.md")
-
+        
         table_primary_key_list = table.get("primaryKey")
         table_primary_key_list = [
             key.replace(f"#{table_name}.", "") for key in table_primary_key_list

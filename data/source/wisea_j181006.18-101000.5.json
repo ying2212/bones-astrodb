@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "WISEA J181006.18-101000.5",
+            "ra_deg": 272.52575,
+            "dec_deg": -10.16681,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Schn20",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "WISEA J181006.18-101000.5"
+        }
+    ]
+}

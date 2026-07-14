@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SDSS J125637.13-022452.4",
+            "ra_deg": 194.1547408,
+            "dec_deg": -2.4145184,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg09.148",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SDSS J125637.13-022452.4"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SDSS J145255.58+272324.4",
+            "ra_deg": 223.2318279,
+            "dec_deg": 27.3904304,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SDSS J145255.58+272324.4"
+        }
+    ]
+}

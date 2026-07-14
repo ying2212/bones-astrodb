@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LSPM J2036+5100",
+            "ra_deg": 309.0900582,
+            "dec_deg": 51.0013042,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg04.2856",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LSPM J2036+5100"
+        }
+    ]
+}

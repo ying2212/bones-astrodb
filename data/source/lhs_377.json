@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LHS 377",
+            "ra_deg": 219.7512861,
+            "dec_deg": 18.6607528,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg04.2856",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LHS 377"
+        }
+    ]
+}
